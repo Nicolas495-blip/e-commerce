@@ -8,21 +8,21 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur      |
-| ------------------------------------------------------- | ----------- |
-| Promotion / groupe                                      | P19/A       |
-| Date du TD                                              | 15/12/2026  |
-| Dépôt Git (URL)                                         | https://... |
-| Branche rendue                                          | `main`      |
-| Dernier commit rendu (hash)                             | 15/12/2026  |
-| Lien vers le dépôt public ou accès donné à l'enseignant |             |
+| Champ                                                   | Valeur                                                |
+| ------------------------------------------------------- | ----------------------------------------------------- |
+| Promotion / groupe                                      | P19/A                                                 |
+| Date du TD                                              | 15/12/2026                                            |
+| Dépôt Git (URL)                                         | https://...                                           |
+| Branche rendue                                          | `main`                                                |
+| Dernier commit rendu (hash)                             | 15/12/2026                                            |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://192.168.20.5/ETU004693/ecommerce-20261215.git |
 
 ### Membres du groupe
 
 | N°  | Nom            | Prénom               | Numéro d'étudiant | E-mail                   | Identifiant Git (pseudo et e-mail des commits) |
 | --- | -------------- | -------------------- | ----------------- | ------------------------ | ---------------------------------------------- |
-| 1   | RAHELISON      | Nambinintsoa Nicolas | ETU004996         | nico.rahelison@gmail.com | @etu004996                                     |
-| 2   | RAHERIMANDIMBY | Jonathan Joseph      | ETU004693         | jonathanyuno21@gmail.com | @etu004693                                     |
+| 1   | RAHELISON      | Nambinintsoa Nicolas | ETU004996         | nico.rahelison@gmail.com | @etu004996 nico.rahelison@gmail.com            |
+| 2   | RAHERIMANDIMBY | Jonathan Joseph      | ETU004693         | jonathanyuno21@gmail.com | @etu004693 jonathanyuno21@gmail.com            |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
-|---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut   | Commits (hash courts) |
+| ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | -------- | --------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | 4996                  | 4693              | en cours | ok                    |
+| 1     | Table `categorie`, menu issu de la base                           |                       |                   |          |                       |
+| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |          |                       |
+| 3     | Fiche produit                                                     |                       |                   |          |                       |
+| 4     | Backoffice : ajout et liste                                       |                       |                   |          |                       |
+| 5     | Backoffice : modification                                         |                       |                   |          |                       |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                   |          |                       |
+| 7     | CRUD catégorie, validations                                       |                       |                   |          |                       |
 
 ---
 
