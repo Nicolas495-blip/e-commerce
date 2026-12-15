@@ -20,4 +20,13 @@ Flight::route('/', function () {
     page('home', [], 'Accueil');
 });
 
+
+Flight::route('/produit/@id:[0-9]+', function ($id) {
+    $produit = fiche_produit($id);
+    if (!$produit) { Flight::notFound(); return; }
+    page('fiche', ['produit' => $produit, 'titre' => $produit['nom']]);
+});
+
+
+
 Flight::start();

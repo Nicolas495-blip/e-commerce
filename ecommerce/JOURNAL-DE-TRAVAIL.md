@@ -8,14 +8,16 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur                                                |
-| ------------------------------------------------------- | ----------------------------------------------------- |
-| Promotion / groupe                                      | P19/A                                                 |
-| Date du TD                                              | 15/12/2026                                            |
-| Dépôt Git (URL)                                         | https://...                                           |
-| Branche rendue                                          | `main`                                                |
-| Dernier commit rendu (hash)                             | 15/12/2026                                            |
-| Lien vers le dépôt public ou accès donné à l'enseignant | https://192.168.20.5/ETU004693/ecommerce-20261215.git |
+| Champ                                                   | Valeur                                            |
+| ------------------------------------------------------- | ------------------------------------------------- |
+| Promotion / groupe                                      | P19/A                                             |
+| Date du TD                                              | 15/12/2026                                        |
+| Dépôt Git (URL)                                         | https://github.com/Nicolas495-blip/e-commerce     |
+| Branche rendue                                          | `main`                                            |
+| Dernier commit rendu (hash)                             | 15/12/2026                                        |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://192.168.20.5/ETU004996/ecommerce-20261215 |
+|                                                         |                                                   |
+|                                                         |                                                   |
 
 ### Membres du groupe
 
@@ -34,10 +36,10 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut   | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | -------- | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | 4996                  | 4693              | en cours | ok                    |
-| 1     | Table `categorie`, menu issu de la base                           | 4693                  | IA                | fait     | ok                    |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | 4996                  | 4693              | terminé  | ok                    |
+| 1     | Table `categorie`, menu issu de la base                           |                       |                   |          |                       |
 | 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |          |                       |
-| 3     | Fiche produit                                                     |                       |                   |          |                       |
+| 3     | Fiche produit                                                     | 4996                  |                   | en cours | ok                    |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |          |                       |
 | 5     | Backoffice : modification                                         |                       |                   |          |                       |
 | 6     | Backoffice : suppression, photos multiples                        |                       |                   |          |                       |
@@ -49,12 +51,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date       | Début | Fin   | Auteur                 | Étape | Travail réalisé                                                        | Fichiers touchés                                                                                                  | Commit(s)                                  | Résultat (OK, partiel, bloqué) |
-| ---------- | ----- | ----- | ---------------------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------ | ------------------------------ |
-| 15/12/2026 | 15:50 | 16:00 | Jonathan RAHERIMADIMBY | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `data/shop.db`, `public/index.php` | `c93efd5eab9bce5285f1527764f27815afda8309` | OK                             |
-|            |       |       |                        |       |                                                                        |                                                                                                                   |                                            |                                |
-|            |       |       |                        |       |                                                                        |                                                                                                                   |                                            |                                |
-|            |       |       |                        |       |                                                                        |                                                                                                                   |                                            |                                |
+| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
+|---|---|---|---|---|---|---|---|---|
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
+| | | | | | | | | |
+| | | | | | | | | |
+| | | | | | | | | |
 
 ---
 
